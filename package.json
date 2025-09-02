@@ -1,0 +1,33 @@
+{
+  "name": "demo-wordpress-theme",
+  "version": "1.0.0",
+  "description": "A modern, responsive WordPress theme for demonstration purposes",
+  "main": "style.css",
+  "scripts": {
+    "build": "echo 'No build process configured yet'",
+    "dev": "echo 'Development mode - theme is ready to use'",
+    "lint": "echo 'Linting not configured yet'"
+  },
+  "keywords": [
+    "wordpress",
+    "theme",
+    "responsive",
+    "demo",
+    "customizer"
+  ],
+  "author": "Your Name",
+  "license": "GPL-2.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/demo-wordpress-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/demo-wordpress-theme/issues"
+  },
+  "homepage": "https://github.com/yourusername/demo-wordpress-theme#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
